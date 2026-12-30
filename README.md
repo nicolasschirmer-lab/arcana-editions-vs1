@@ -1,0 +1,2 @@
+# ARCANA — V1
+Site statique, sans dépendance. Ouvrir index.html dans un navigateur. Pour GitHub Pages, déposer les trois fichiers index.html, style.css et app.js à la racine du dépôt, puis Settings > Pages > Deploy from a branch > main > / (root). Les couvertures, biographies détaillées, mentions légales et liens Amazon non confirmés restent à compléter. Lord Glitch est exclu de ce site. Les deux ASIN fournis sont repris du projet, non vérifiés en ligne.
